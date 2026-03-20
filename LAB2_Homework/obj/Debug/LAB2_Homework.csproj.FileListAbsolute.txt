@@ -1,0 +1,68 @@
+D:\C#\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe.config
+D:\C#\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe
+D:\C#\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.pdb
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.AssemblyReference.cache
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Form1.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Properties.Resources.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.GenerateResource.cache
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.CoreCompileInputs.cache
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.exe
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.pdb
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.LoginForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.CoursesForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.DepartmentsForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.InstructorsForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.MainForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentEnrollmentsForm.resources
+D:\C#\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentsForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe.config
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.pdb
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.AssemblyReference.cache
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.CoursesForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.DepartmentsForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Form1.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.InstructorsForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.LoginForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.MainForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Properties.Resources.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentEnrollmentsForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentsForm.resources
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.GenerateResource.cache
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.CoreCompileInputs.cache
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.exe
+C:\Users\d.phuoc\Downloads\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.exe
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\LAB2_Homework.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\BLL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\DAL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\EntityFramework.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\BLL.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\BLL.dll.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\DAL.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\DAL.dll.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\EntityFramework.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.AssemblyReference.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.CoursesForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.DepartmentsForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Form1.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.InstructorsForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.LoginForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.MainForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.Properties.Resources.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentEnrollmentsForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.StudentsForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.GenerateResource.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.CoreCompileInputs.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Hom.1617B116.Up2Date
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.exe
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.CustomerForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.ProductForm.resources
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.SupplierForm.resources
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.csproj.AssemblyReference.cache
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.exe
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\LAB2_Homework\obj\Debug\LAB2_Homework.pdb

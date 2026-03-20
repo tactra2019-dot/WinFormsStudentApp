@@ -1,0 +1,30 @@
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.dll.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.dll.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.pdb
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.dll.config
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\BLL.pdb
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.pdb
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\DAL.dll.config
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.xml
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\BLL\obj\Debug\BLL.pdb

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="2533ed1b-b916-41ac-adf4-448988f869c6" />
+  <Project Path="DAL/DAL.csproj" Id="35f46520-ae3b-4260-93bd-f6ce75fd60c1" />
+  <Project Path="LAB2_Homework/LAB2_Homework.csproj" Id="5608630a-89fe-4346-94cd-e633c90e8800" />
+</Solution>

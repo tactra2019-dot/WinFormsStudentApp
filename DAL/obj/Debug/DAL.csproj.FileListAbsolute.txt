@@ -1,0 +1,24 @@
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.dll.config
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.pdb
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.Up2Date
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.dll
+C:\Users\d.phuoc\OneDrive\Attachments\code\C #\524H0025_PhanDinhPhuoc_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.pdb
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.dll.config
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\DAL.pdb
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.xml
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.dll
+D:\C#\524H0126_VoTanTai_Lab2\524H0126_VoTanTai_Lab2\LAB2_Homework\DAL\obj\Debug\DAL.pdb
